@@ -35,6 +35,11 @@ in the future.
 
 VERSIONS = [
     # keep sorted
+<<<<<<< HEAD   (423a2d Update README.md for clang-r530567 am: 5dedfe5cc1)
+=======
+    "r487747c",
+    "r498229b",
+>>>>>>> BRANCH (fd582b Remove unused clang-r475365b.)
     "r522817",
     "r530567",
 ]
