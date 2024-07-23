@@ -35,6 +35,10 @@ in the future.
 
 VERSIONS = [
     # keep sorted
+<<<<<<< TARGET BRANCH (583d8f [automerger skipped] Remove unused clang-r475365b. am: fd582)
+=======
+    "r498229b",
+>>>>>>> SOURCE BRANCH (523274 Remove unused clang-r487747c.)
     "r522817",
     "r530567",
 ]
