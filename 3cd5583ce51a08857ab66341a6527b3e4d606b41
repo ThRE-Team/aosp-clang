@@ -16,6 +16,24 @@
       "message": "This should come from upstream, but having it here as a PoC.",
       "revId": "3cd5583ce51a08857ab66341a6527b3e4d606b41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e06d4ba_cc86173d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1961395
+      },
+      "writtenOn": "2026-03-24T18:45:53Z",
+      "side": 1,
+      "message": "Change is merged now.",
+      "parentUuid": "5ac8e047_72f97696",
+      "revId": "3cd5583ce51a08857ab66341a6527b3e4d606b41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
